@@ -1,0 +1,55 @@
+.create-project {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.create-project h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.create-project form div {
+    margin-bottom: 15px;
+}
+
+.create-project label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.create-project input,
+.create-project textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.create-project button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.create-project button:disabled {
+    background: #ccc;
+}
+
+.success {
+    margin-top: 15px;
+    color: green;
+}
+
+.error {
+    margin-top: 15px;
+    color: red;
+}

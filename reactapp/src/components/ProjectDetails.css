@@ -1,0 +1,65 @@
+.project-details {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 700px;
+    margin: 2rem auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-family: Arial, sans-serif;
+}
+
+.project-details h1 {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+    color: #2c3e50;
+}
+
+.project-details p {
+    margin: 0.5rem 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.project-details .skills {
+    font-weight: bold;
+    color: #16a085;
+}
+
+.project-details button {
+    background-color: #3498db;
+    border: none;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.project-details button:hover {
+    background-color: #2980b9;
+}
+
+.project-details input {
+    padding: 0.6rem;
+    margin: 0.5rem 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+    font-size: 1rem;
+}
+
+[data-testid="loading-details"] {
+    color: #888;
+    font-style: italic;
+    text-align: center;
+}
+
+[data-testid="project-details-error"] {
+    color: #e74c3c;
+    background: #fdecea;
+    padding: 0.5rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
